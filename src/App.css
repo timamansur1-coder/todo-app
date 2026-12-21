@@ -1,3 +1,5 @@
+@import './Components/todo-form/todo-form.css';
+
 .app {
   width: min(560px, calc(100% - 32px));
   margin: 48px auto;
@@ -21,62 +23,6 @@
   color: var(--muted);
   font-size: 15px;
   font-weight: 500;
-}
-
-/* форма добавления */
-.add-form {
-  display: flex;
-  margin-bottom: 8px;
-  border: 2px solid var(--ink);
-  border-radius: 14px;
-  overflow: hidden;
-  background: #fff;
-}
-
-.add-form:focus-within {
-  outline: 3px solid var(--saffron);
-  outline-offset: 2px;
-}
-
-.add-form input {
-  flex: 1;
-  min-width: 0;
-  padding: 14px 16px;
-  border: none;
-  background: transparent;
-  color: var(--ink);
-  font: inherit;
-  font-size: 17px;
-  font-weight: 500;
-}
-
-.add-form input::placeholder {
-  color: var(--muted);
-  opacity: 0.8;
-}
-
-.add-form input:focus {
-  outline: none;
-}
-
-.add-form button {
-  padding: 0 22px;
-  border: none;
-  background: var(--ink);
-  color: var(--paper);
-  font: inherit;
-  font-size: 16px;
-  font-weight: 700;
-  cursor: pointer;
-  transition: background 0.15s;
-}
-
-.add-form button:hover {
-  background: #1d4d57;
-}
-
-.add-form button:active {
-  background: #0c252b;
 }
 
 /* список */
@@ -166,10 +112,6 @@ li button:hover {
   .app {
     margin: 16px auto;
     padding: 28px 20px 20px;
-  }
-
-  .add-form button {
-    padding: 0 16px;
   }
 }
 

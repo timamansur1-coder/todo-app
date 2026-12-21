@@ -1,0 +1,61 @@
+/* форма добавления */
+.add-form {
+  display: flex;
+  margin-bottom: 8px;
+  border: 2px solid var(--ink);
+  border-radius: 14px;
+  overflow: hidden;
+  background: #fff;
+}
+
+.add-form:focus-within {
+  outline: 3px solid var(--saffron);
+  outline-offset: 2px;
+}
+
+.add-form input {
+  flex: 1;
+  min-width: 0;
+  padding: 14px 16px;
+  border: none;
+  background: transparent;
+  color: var(--ink);
+  font: inherit;
+  font-size: 17px;
+  font-weight: 500;
+}
+
+.add-form input::placeholder {
+  color: var(--muted);
+  opacity: 0.8;
+}
+
+.add-form input:focus {
+  outline: none;
+}
+
+.add-form button {
+  padding: 0 22px;
+  border: none;
+  background: var(--ink);
+  color: var(--paper);
+  font: inherit;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.add-form button:hover {
+  background: #1d4d57;
+}
+
+.add-form button:active {
+  background: #0c252b;
+}
+
+@media (max-width: 480px) {
+  .add-form button {
+    padding: 0 16px;
+  }
+}

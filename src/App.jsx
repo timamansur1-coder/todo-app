@@ -31,6 +31,14 @@ function App() {
     <h1>список дел</h1>
     <p className='stats'> Выполнено: {doneCount} из {todos.length}</p> 
     <TodoForm onAdd={addTodo}/>
+    {/* <ul>
+    {todos.map((todo) => (
+    <li key={todo.id} className={todo.complited ? 'done' : ''}>
+      <span onClick={() => toggleTodo(todo.id)}>{todo.text}</span>
+      <button onClick={() => deleteTodo(todo.id)}>✕</button>
+    </li>
+  ))}
+</ul> */}
   </div>
   </>)
 }
