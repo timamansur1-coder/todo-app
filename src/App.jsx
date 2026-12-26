@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import './App.css'
 import TodoForm from './Components/todo-form/todo-form'
+import TodoList from './Components/todo-list/todo-list'
 function App() {
   const [todos, setTodos ] = useState([
     {id:1,text:'Изучить реакт', complited : false},
@@ -31,14 +32,6 @@ function App() {
     <h1>список дел</h1>
     <p className='stats'> Выполнено: {doneCount} из {todos.length}</p> 
     <TodoForm onAdd={addTodo}/>
-    {/* <ul>
-    {todos.map((todo) => (
-    <li key={todo.id} className={todo.complited ? 'done' : ''}>
-      <span onClick={() => toggleTodo(todo.id)}>{todo.text}</span>
-      <button onClick={() => deleteTodo(todo.id)}>✕</button>
-    </li>
-  ))}
-</ul> */}
   </div>
   </>)
 }
