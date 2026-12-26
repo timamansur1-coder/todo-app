@@ -18,6 +18,10 @@
   text-transform: capitalize;
 }
 
+.app h1 + .add-form {
+  margin-top: 24px;
+}
+
 .stats {
   margin: 10px 0 28px;
   color: var(--muted);
@@ -44,19 +48,30 @@ li:last-child {
   border-bottom: none;
 }
 
-/* круглый чекбокс, рисуется стилями */
-li::before {
-  content: '';
+li label {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  cursor: pointer;
+}
+
+/* круглый чекбокс */
+li input[type='checkbox'] {
+  appearance: none;
   flex: none;
   width: 28px;
   height: 28px;
+  margin: 0;
   border: 2px solid var(--ink);
   border-radius: 50%;
   background: transparent;
+  cursor: pointer;
   transition: background 0.18s, border-color 0.18s;
 }
 
-li.done::before {
+li input[type='checkbox']:checked {
   border-color: var(--saffron);
   background:
     url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2312343b' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E")
@@ -69,12 +84,11 @@ li span {
   font-size: 18px;
   font-weight: 600;
   line-height: 1.35;
-  cursor: pointer;
   overflow-wrap: anywhere;
   transition: color 0.18s;
 }
 
-li.done span {
+li input:checked + span {
   color: var(--muted);
   font-weight: 500;
   text-decoration: line-through;

@@ -7,7 +7,6 @@ function App() {
     {id:1,text:'Изучить реакт', complited : false},
     {id:2,text:'Написать код', complited : false}
   ])
-  const [text, setText] = useState('')
   const addTodo = (text) => {
     const newTodo = {
       id : Date.now(),
@@ -30,8 +29,13 @@ function App() {
   return (<>
   <div className='app'>
     <h1>список дел</h1>
+    <TodoForm onAdd = {addTodo}/>
     <p className='stats'> Выполнено: {doneCount} из {todos.length}</p> 
-    <TodoForm onAdd={addTodo}/>
+    <TodoList
+      todos = {todos}
+      onToggle = {toggleTodo}
+      onDelete={deleteTodo}
+    />
   </div>
   </>)
 }

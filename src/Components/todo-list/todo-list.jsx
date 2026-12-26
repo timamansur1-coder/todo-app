@@ -6,7 +6,8 @@ function TodoList ({todos , onToggle , onDelete}){
         <p>Список дел пуст</p>
     ) : (
 <ul>
-{todos.map((todo) => (
+{todos.map((todo) => {
+    return (
     <li key={todo.id}>
         <label>
             <input type="checkbox" 
@@ -17,7 +18,8 @@ function TodoList ({todos , onToggle , onDelete}){
         </label>
         <button onClick={()=>onDelete(todo.id)}>Х</button>
     </li>
-    ))}
+    );
+    })}
 </ul>
 )}
 </div>
